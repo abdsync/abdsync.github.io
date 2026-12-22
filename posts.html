@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#212737">
+    <meta name="description" content="Writing about web development, Docker, and things I'm learning.">
+    <title>Posts | Muhammad Abdullah</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navigation" aria-label="Main navigation">
+            <a class="brand" href="index.html">Muhammad Abdullah</a>
+            <div class="navigation-links">
+                <a href="posts.html" aria-current="page">Posts</a>
+                <a href="projects.html">Projects</a>
+                <button class="icon-button search-toggle" type="button" aria-label="Search posts" aria-expanded="false" aria-controls="post-search">
+                    <img src="assets/search.png" alt="">
+                </button>
+                <button class="icon-button theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+                    <img src="assets/sun.png" alt="">
+                </button>
+            </div>
+        </nav>
+        <div class="search-panel" id="post-search" hidden>
+            <label class="visually-hidden" for="post-filter">Search posts</label>
+            <input id="post-filter" type="search" placeholder="Search posts…" autocomplete="off">
+        </div>
+    </header>
+
+    <main class="page-content">
+        <div class="page-heading">
+            <p class="eyebrow">Notes and tutorials</p>
+            <h1>Posts</h1>
+        </div>
+        <section class="post-list" aria-label="Posts">
+            <article class="post-card" data-filter-item>
+                <img src="assets/1-docker-whale.svg" alt="" aria-hidden="true">
+                <div class="post-card-copy">
+                    <time class="post-date" datetime="2026-11-24">Nov 24, 2026</time>
+                    <h2><a href="https://abdsync.hashnode.dev/docker-layers-without-the-magic">Docker Layers, Without the Magic</a></h2>
+                </div>
+            </article>
+        </section>
+        <p class="empty-state" id="no-posts" role="status" hidden>No posts match your search.</p>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="current-year">2026</span> Muhammad Abdullah</p>
+    </footer>
+</body>
+</html>
